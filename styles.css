@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  margin: 0;
+  padding: 0 20px;
+  color: #222222;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  background-color: #14263A;
+  padding: 10px;
+}
+
+footer {
+  background-color: #14263A;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  padding: 10px;
+}
+
+.button {
+  background-color: #F2B705;
+  color: #14263A;
+  padding: 10px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* 3 across on desktop, see the media query at the bottom */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.cards div {
+  background-color: #EEF3F1;
+  padding: 15px;
+  margin: 5px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  font-size: 18px;
+}
+
+.error {
+  color: #B3261E;
+}
+
+a:focus, button:focus, input:focus, select:focus {
+  outline: 3px solid #F2B705;
+}
+
+@media (max-width: 700px) {
+  body {
+    font-size: 16px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

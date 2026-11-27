@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a trial | StudySmart</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="StudySmart logo" width="40" height="40">
+    <nav aria-label="Main menu">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="programmes.html">Programmes</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Book a trial</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Book a free trial lesson</h1>
+
+    <!-- novalidate so my own messages show instead -->
+    <form id="trial-form" novalidate onsubmit="return checkForm()">
+
+      <label for="name">Full name</label>
+      <input id="name" type="text">
+      <p class="error" id="name-error"></p>
+
+      <label for="email">Email</label>
+      <input id="email" type="text">
+      <p class="error" id="email-error"></p>
+
+      <label for="phone">Phone number</label>
+      <input id="phone" type="text">
+      <p class="error" id="phone-error"></p>
+
+      <label for="level">Programme</label>
+      <select id="level">
+        <option value="">Choose one</option>
+        <option>SEA</option>
+        <option>CSEC</option>
+        <option>CAPE</option>
+      </select>
+      <p class="error" id="level-error"></p>
+
+      <button class="button" type="submit">Send</button>
+      <p id="success"></p>
+    </form>
+
+    <h2>Contact details</h2>
+    <p>Phone: 868-555-0123</p>
+    <p>Email: info@studysmart.example</p>
+  </main>
+
+  <footer>
+    <p>© 2026 StudySmart Learning Centre</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
